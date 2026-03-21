@@ -38,6 +38,20 @@ I build production AI systems that solve real business problems. My recent work 
 
 ---
 
+### Highlight: MyRashifal+ — AI-Powered Vedic Astrology Platform
+
+> **[MyRashifal+](https://github.com/Samarth0211/MyRashifal)** — A premium full-stack astrology web app with real astronomical calculations and AI-powered interpretation. **[Live Demo](https://my-rashifal.vercel.app)**
+
+- **Real ephemeris calculations** using `astronomy-engine` with Lahiri ayanamsa — no AI-generated numbers
+- Kundli charts, daily horoscopes, compatibility matching, and premium reports (Career, Marriage, Health)
+- **Claude AI** (Sonnet for reports, Haiku for Q&A) interprets pre-calculated planetary data
+- Razorpay payment integration with HMAC signature verification
+- Multi-language support (English, Hindi, Marathi) with full i18n
+
+**Stack:** Next.js 14 + React 18 + MongoDB Atlas + Tailwind CSS | Google OAuth (NextAuth v5) | AES-256 encryption | Deployed on Vercel
+
+---
+
 ### Other Projects
 
 | Project | Description |
