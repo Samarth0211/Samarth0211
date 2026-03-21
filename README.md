@@ -1,40 +1,40 @@
-# Hi, I'm Samarth Bhamare
+# Hey, I'm Samarth Bhamare
 
-**AI & Data Engineer** | Python, Cloud (AWS/GCP/Azure), LLMs & Workflow Automation
-Open to opportunities in Australia | Available for relocation
+**Agentic AI Engineer | LLM Systems | Production ML**
+
+I build production AI systems that automate complex workflows. Currently exploring AI/ML Engineering roles in Australia and Europe.
 
 ---
 
-I build production AI systems that solve real business problems. My recent work includes an **end-to-end Life Care Plan generation system** that cut processing time from hours to under 60 minutes, handling medical document ingestion, LLM-driven analysis, and automated report generation.
+## What I've Built
 
-### What I Bring
+| Project | Description | Live Demo |
+|---------|-------------|-----------|
+| [AgentBoard](https://github.com/Samarth0211/AgentBoard) | Visual multi-agent LLM workflow builder with real-time execution | [agentboard-tan.vercel.app](https://agentboard-tan.vercel.app) |
+| [RAG Playground](https://github.com/Samarth0211/RAGPlayground) | Upload PDF, chat with RAG, see retrieved chunks highlighted | [ragplayground.vercel.app](https://ragplayground.vercel.app) |
+| [LLM Eval Studio](https://github.com/Samarth0211/LLMEvalStudio) | Multi-metric LLM output evaluation with radar charts | [llmevalstudio.vercel.app](https://llmevalstudio.vercel.app) |
+| [CloudPilot](https://github.com/Samarth0211/CloudPilot) | AI-powered multi-cloud cost intelligence dashboard | [cloudpilot-chi.vercel.app](https://cloudpilot-chi.vercel.app) |
 
-- **AI Engineering** — LLM integrations, RAG pipelines, agentic workflows, prompt engineering
-- **Data Engineering** — ETL pipelines, data warehousing (Snowflake, Redshift), Apache Airflow orchestration
-- **Backend Development** — FastAPI, Django, Flask; REST API design and microservices
-- **Cloud & Infrastructure** — AWS, GCP, Azure, Terraform, CI/CD pipelines
-- **Automation** — n8n workflow automation, document processing pipelines, web scraping (Playwright, Selenium)
+---
 
-### Tech Stack
+## Production Experience
 
-**Languages:** Python, SQL, R, TypeScript
-**AI/ML:** TensorFlow, PyTorch, scikit-learn, OpenCV, LangChain
-**Cloud:** AWS, GCP, Azure, Terraform
-**Data:** PostgreSQL, MongoDB, MySQL, Snowflake, Redis, Supabase
-**Frameworks:** FastAPI, Django, Flask
-**Tools:** Apache Airflow, n8n, Docker, Git, Power BI, Postman
+- Sole architect of a **multi-agent LLM platform** processing 400+ workflows/month at 95% accuracy
+- Built a **153-point LLM evaluation framework** using BLEURT, BERTScore, ROUGE-L
+- Reduced LLM inference latency by **85%** through concurrent agent architecture
+- Built an **end-to-end Life Care Plan generation system** cutting processing time from hours to under 60 minutes
+- **M.Sc. Data Science**, Deakin University, Melbourne, Australia
 
-### Highlight: CloudPilot — Multi-Cloud Cost Optimizer
+## Tech Stack
 
-> **[CloudPilot](https://github.com/Samarth0211/CloudPilot)** — A full-stack SaaS application that monitors cloud spending across AWS, GCP, and Azure in a single dashboard.
-
-- Detects **unused resources** (idle EC2s, unattached EBS volumes, orphaned Elastic IPs) and generates fix commands
-- **AI-powered chat assistant** (Groq/Llama 3.3 70B) for cost optimization recommendations
-- **30-day cost forecasting** using linear regression with week-over-week trend analysis
-- Smart **alert system** with configurable thresholds for spending spikes and waste detection
-- Tag-based cost grouping by Environment, Team, and Project
-
-**Stack:** FastAPI + React 19 + Supabase (PostgreSQL) + Tailwind CSS | AES-256 encrypted credentials | Deployed on Vercel + Render
+```
+LLM & Agents:   LangChain | RAG | Tool-Calling | Reflection Loops | Prompt Engineering
+Backend:         Python | FastAPI | Node.js | REST APIs | Microservices
+Cloud:           AWS (Lambda, S3, EC2, Redshift) | GCP | Vertex AI | Docker
+Data:            Snowflake | MongoDB | PostgreSQL | SQL | Power BI
+ML Evaluation:   BLEURT | BERTScore | ROUGE-L | Hallucination Detection
+Frontend:        Next.js | React | TypeScript | Tailwind CSS
+```
 
 ---
 
@@ -46,9 +46,8 @@ I build production AI systems that solve real business problems. My recent work 
 - Kundli charts, daily horoscopes, compatibility matching, and premium reports (Career, Marriage, Health)
 - **Claude AI** (Sonnet for reports, Haiku for Q&A) interprets pre-calculated planetary data
 - Razorpay payment integration with HMAC signature verification
-- Multi-language support (English, Hindi, Marathi) with full i18n
 
-**Stack:** Next.js 14 + React 18 + MongoDB Atlas + Tailwind CSS | Google OAuth (NextAuth v5) | AES-256 encryption | Deployed on Vercel
+**Stack:** Next.js 14 + React 18 + MongoDB Atlas + Tailwind CSS | Google OAuth (NextAuth v5)
 
 ---
 
@@ -56,7 +55,7 @@ I build production AI systems that solve real business problems. My recent work 
 
 | Project | Description |
 |---------|-------------|
-| [samarth-portfolio](https://github.com/Samarth0211/samarth-portfolio) | Personal portfolio site built with TypeScript — [samarthbhamare.vercel.app](https://samarthbhamare.vercel.app) |
+| [samarth-portfolio](https://github.com/Samarth0211/samarth-portfolio) | Personal portfolio site — [samarthbhamare.vercel.app](https://samarthbhamare.vercel.app) |
 | [Updated-Whatsapp-Chat-Analyzer](https://github.com/Samarth0211/Updated-Whatsapp-Chat_Analyzer) | NLP-powered chat analytics tool with sentiment analysis and visualization |
 | [CarPricePrediction](https://github.com/Samarth0211/CarPricePrediction) | End-to-end ML pipeline for vehicle price prediction with model deployment |
 | [Olympics-Data-Analysis](https://github.com/Samarth0211/Olympics-Data-Analysis) | Exploratory data analysis and visualization of historical Olympics data |
@@ -72,4 +71,9 @@ I build production AI systems that solve real business problems. My recent work 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samarth-bhamare/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhamaresamarth@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@aimadesy)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://samarthbhamare.vercel.app)
+
+---
+
+*Currently open to AI/ML Engineering and GenAI roles in Australia and Europe.*
