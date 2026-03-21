@@ -1,18 +1,61 @@
-# 💫 About Me:
-🔭 I'm currently working on<br>I'm currently working as an AI engineer, developing AI applications on n8n. I specialize in the US healthcare industry where I've created an AI system that can generate end-to-end Life Care Plan reports within an hour. I'm also building medical document processing pipelines, optimizing workflow automation systems, and working with FastAPI, Google Cloud Platform, AWS, and Snowflake for healthcare data integration.<br>👯 I'm looking to collaborate on<br>I'm looking to collaborate on projects closely related to Agentic AI and MCP servers, primarily in the social media or healthcare industries. I'm particularly interested in workflow automation, RAG implementations, and complex data processing pipelines that solve real-world problems.<br>🤝 I'm looking for help with<br>I'm looking for help with scaling n8n workflows in production environments, optimizing concurrent processing systems, and best practices for handling high-volume medical document processing. I'm also interested in advanced patterns for integrating LLMs with traditional data systems.<br>🌱 I'm currently learning<br>I'm currently learning about data engineering topics like CI/CD pipelines, data storage options like AWS Redshift and Snowflake optimization, and exploring advanced concepts in parallel processing and workflow orchestration at scale.<br>💬 Ask me about<br>Ask me about n8n workflow automation, healthcare AI systems, building FastAPI backends, integrating AI into production workflows, medical document processing, or anything related to workflow optimization and cloud infrastructure (AWS/GCP).<br>⚡ Fun fact<br>I built an AI-powered Life Care Plan generation system that reduced processing time from hours to under an hour, and I run a YouTube channel called "AI Madesy" with 3.16k subscribers focused on AI tools and automation.
+# Hi, I'm Samarth Bhamare
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/samarth-bhamare/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@AIMadesy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhamaresamarth@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Samarth0211&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Samarth0211&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Samarth0211&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**AI & Data Engineer** | Python, Cloud (AWS/GCP/Azure), LLMs & Workflow Automation
+Open to opportunities in Australia | Available for relocation
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Samarth0211&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I build production AI systems that solve real business problems. My recent work includes an **end-to-end Life Care Plan generation system** that cut processing time from hours to under 60 minutes, handling medical document ingestion, LLM-driven analysis, and automated report generation.
+
+### What I Bring
+
+- **AI Engineering** — LLM integrations, RAG pipelines, agentic workflows, prompt engineering
+- **Data Engineering** — ETL pipelines, data warehousing (Snowflake, Redshift), Apache Airflow orchestration
+- **Backend Development** — FastAPI, Django, Flask; REST API design and microservices
+- **Cloud & Infrastructure** — AWS, GCP, Azure, Terraform, CI/CD pipelines
+- **Automation** — n8n workflow automation, document processing pipelines, web scraping (Playwright, Selenium)
+
+### Tech Stack
+
+**Languages:** Python, SQL, R, TypeScript
+**AI/ML:** TensorFlow, PyTorch, scikit-learn, OpenCV, LangChain
+**Cloud:** AWS, GCP, Azure, Terraform
+**Data:** PostgreSQL, MongoDB, MySQL, Snowflake, Redis, Supabase
+**Frameworks:** FastAPI, Django, Flask
+**Tools:** Apache Airflow, n8n, Docker, Git, Power BI, Postman
+
+### Highlight: CloudPilot — Multi-Cloud Cost Optimizer
+
+> **[CloudPilot](https://github.com/Samarth0211/CloudPilot)** — A full-stack SaaS application that monitors cloud spending across AWS, GCP, and Azure in a single dashboard.
+
+- Detects **unused resources** (idle EC2s, unattached EBS volumes, orphaned Elastic IPs) and generates fix commands
+- **AI-powered chat assistant** (Groq/Llama 3.3 70B) for cost optimization recommendations
+- **30-day cost forecasting** using linear regression with week-over-week trend analysis
+- Smart **alert system** with configurable thresholds for spending spikes and waste detection
+- Tag-based cost grouping by Environment, Team, and Project
+
+**Stack:** FastAPI + React 19 + Supabase (PostgreSQL) + Tailwind CSS | AES-256 encrypted credentials | Deployed on Vercel + Render
+
+---
+
+### Other Projects
+
+| Project | Description |
+|---------|-------------|
+| [samarth-portfolio](https://github.com/Samarth0211/samarth-portfolio) | Personal portfolio site built with TypeScript — [samarthbhamare.vercel.app](https://samarthbhamare.vercel.app) |
+| [Updated-Whatsapp-Chat-Analyzer](https://github.com/Samarth0211/Updated-Whatsapp-Chat_Analyzer) | NLP-powered chat analytics tool with sentiment analysis and visualization |
+| [CarPricePrediction](https://github.com/Samarth0211/CarPricePrediction) | End-to-end ML pipeline for vehicle price prediction with model deployment |
+| [Olympics-Data-Analysis](https://github.com/Samarth0211/Olympics-Data-Analysis) | Exploratory data analysis and visualization of historical Olympics data |
+
+### GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Samarth0211&theme=default&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samarth0211&theme=default&hide_border=true&layout=compact&langs_count=8" height="165" />
+</p>
+
+### Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samarth-bhamare/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhamaresamarth@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://samarthbhamare.vercel.app)
