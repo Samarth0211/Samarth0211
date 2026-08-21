@@ -2,7 +2,7 @@
 
 **AI Engineer — Agentic Systems & Applied LLMs**
 
-I build production AI systems end-to-end, from design to deployment. Currently exploring AI/ML Engineering roles in Australia and Europe.
+I build production AI systems end-to-end, from design to deployment. Currently exploring AI/ML Engineering roles.
 
 ---
 
